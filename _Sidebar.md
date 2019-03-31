@@ -1,13 +1,13 @@
 <ol>
-  <li><a href="https://github.com/baloise/pelan-api/wiki/">Start</a></li>
-  <li><a href="https://github.com/baloise/pelan-api/wiki/Requirements">General Requirements</a></li>
-  <li><a href="https://github.com/baloise/pelan-api/wiki/Endpoints">Endpoints</a>
-    <ul>
-      <li>User
+    <li><a href="https://github.com/baloise/pelan-api/wiki/">Start</a></li>
+    <li><a href="https://github.com/baloise/pelan-api/wiki/Requirements">General Requirements</a></li>
+    <li><a href="https://github.com/baloise/pelan-api/wiki/Endpoints">Endpoints</a>
         <ul>
-          <li><a href="https://github.com/baloise/pelan-api/wiki/Endpoints-User:Login">/login</a></li>
+            <li>User
+                <ul>
+                    <li><a href="https://github.com/baloise/pelan-api/wiki/Endpoints-User:Login">/login</a></li>
+                </ul>
+            </li>
         </ul>
-      </li>
-    </ul>
-  </li>
+    </li>
 </ol>
