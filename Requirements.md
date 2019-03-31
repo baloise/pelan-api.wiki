@@ -1,3 +1,5 @@
+(This hasn't been translated yet)
+
 1. Benutzer gehören zu einem Team. Von einem Benutzer werden übliche Kontaktdaten gespeichert, wobei ein encrypted Key zur Authentifizierung genutzt werden soll. Zur besseren Anzeige kann (aber muss nicht) er auch einen Nickname haben, und es soll klar sein, welche Sprache er spricht (Deutsch, Englisch) Ein Benutzer kann in genau einem Team sein und hat dort eine Rolle. Es soll ersichtlich sein, wann der Benutzer zuletzt eine Anmeldung getätigt hat. Ein Benutzer kann auch Entwickler sein, was durch einen true/false Wert dargestellt werden soll. Dieser Wert soll aber nur mit speziellen Berechtigungen gesetzt werden können. Wenn ein Benutzer in einem Team ist, muss er eine Rolle haben.
 
 2. Ein Benutzer, welcher keinem Team zugeordnet ist, kann etweder eines erstellen oder durch die Eingabe eines Einladungs-Codes einem bestehenden Team beitreten. 
