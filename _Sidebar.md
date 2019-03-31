@@ -4,7 +4,7 @@
     <li><a href="https://github.com/baloise/pelan-api/wiki/Endpoints">Endpoints</a>
         <ul>
             <li>User
-                <ul>
+                <ul>Test
                     <li><a href="https://github.com/baloise/pelan-api/wiki/Endpoints-User_Login">/login</a></li>
                 </ul>
             </li>
