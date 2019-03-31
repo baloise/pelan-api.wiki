@@ -1,5 +1,5 @@
-[- Home](https://github.com/baloise/pelan-api/wiki/)
+[Home](https://github.com/baloise/pelan-api/wiki/)
 
-[- General Requirements](https://github.com/baloise/pelan-api/wiki/Requirements)
+[General Requirements](https://github.com/baloise/pelan-api/wiki/Requirements)
 
-[- Endpoints](https://github.com/baloise/pelan-api/wiki/Endpoints)
+[Endpoints](https://github.com/baloise/pelan-api/wiki/Endpoints)
