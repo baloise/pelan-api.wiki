@@ -1,3 +1,1 @@
-# Pelan-API Docs
-
-Here you will find everything about the Endpoints and Functions of this Rest-API.
+# [Go to API-Documentation](https://documenter.getpostman.com/view/6073079/S17jVXSG)
